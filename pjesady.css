@@ -10,3 +10,118 @@ nav a:hover{
     color: white;
     background-color: rgba(255,255,255,0.18);
 }
+nav li:last-child a{
+    color: #0b1f3a;
+    background-color: #f5b800;
+}
+nav li:last-child a:hover{
+    color: #0b1f3a;
+    background-color: #ffd23f;
+}
+.hero {
+  padding: 60px 32px;
+  text-align: center;
+  color: white;
+  border-top: none;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 184, 0, 0.35), transparent 45%),
+    linear-gradient(135deg, #0b1f3a, #1f4e8c);
+}
+.hero h2{
+    font-size: 2.3rem;
+    color: white;
+}
+.hero p{
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #dbe6f7;
+}
+.hero a{
+    display: inline-block;
+    margin: 6px;
+    padding: 10px 22px;
+    color:#0b1f3a;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #f5b800;
+    border-radius: 8px;
+}
+.hero a:hover{
+    color: #0b1f3a;
+    background-color: #ffd23f;
+}
+.kategori ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.kategori li{
+    padding: 8px 18px;
+    font-weight: 600;
+    color: #1f4e8c;
+    background-color: #eaf1fb;
+    border: 1px solid #c5d6ee;
+    border-radius: 999px;
+}
+.kartat{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.kartat h2{
+    flex-basis: 100%;
+    margin-bottom: 0;
+}
+.kartat article{
+    flex: 1 1 260px;
+}
+article{
+    padding: 18px;
+    background-color: #fbfcfe;
+    border: 1px solid #dde5f1;
+    border-left: 5px solid #f5b800;
+    border-radius: 10px;
+}
+article:hover{
+    box-shadow: 0 6px 16px rgba(11,31.58.0.15)
+}
+article h3{
+    margin-top: 0;
+    color: #0b1f3a;
+}
+article p{
+    margin: 4px 0;
+}
+article a{
+    font-weight: bold;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+caption{
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: left;
+    color: #0b1f3a;
+}
+th,td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dde5f1;
+}
+thead{
+    color: white;
+    background-color: #0b1f3a;
+}
+tbody tr:hover{
+    background-color: #fff8e1;
+}
+tfoot{
+    font-weight: bold;
+    background-color: #eaf1fb;
+}
