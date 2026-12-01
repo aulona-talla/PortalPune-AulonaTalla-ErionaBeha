@@ -1,9 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="sq">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portal Pune - Ballina</title>
+    <link rel="stylesheet" href="baza.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="pjesady.css" />
+    <link rel="stylesheet" href="forms.css" />
+    <link rel="stylesheet" href="slider.css" />
+    <link rel="stylesheet" href="responsive.css" />
   </head>
   <body>
     <header>
@@ -13,23 +19,68 @@
         <ul>
           <li><a href="index.html">Ballina</a></li>
           <li><a href="punet.html">Shpallje e Punes</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
           <li><a href="login.html">Hyr(Login)</a></li>
           <li><a href="register.html">Regjistrohu(register)</a></li>
         </ul>
       </nav>
     </header>
-    <main>
-      <section>
-        <h2>Mire se vini ne Portal Pune</h2>
+
+    <section class="slider">
+      <div class="slide slide-1 aktiv">
+        <h2>Gjeni punen e endrrave tuaja</h2>
         <p>
-          Portal Pune bashkon kerkuesit e punes me kompanite qe kerkojne ounojes
-          te rinje.Shfletoni vendet e lira te punes,krijoni llogarine tuaj dhe
-          aplikoni sa me shpejt.
+          Portal Pune bashkon kerkuesit e punes me kompanite me te mira ne
+          Kosove.
         </p>
-        <p><a href="punet.html">Shiko te gjitha punet</a></p>
-        <p><a href="register.html">Krijo llogari falas</a></p>
+        <div class="slide-butonat">
+          <a href="punet.html">Shiko punet</a>
+          <a href="register.html">Krijo llogari falas</a>
+        </div>
+      </div>
+
+      <div class="slide slide-2">
+        <h2>TechKos po puneson zhvillues</h2>
+        <p>Bashkohu me ekipin tone ne Prishtine.Apliko para afatit</p>
+        <div class="slide-butonat">
+          <a href="punet.html">Apliko tani</a>
+          <a href="rreth-nesh.html">Meso me shume</a>
+        </div>
+      </div>
+
+      <div class="slide slide-3">
+        <h2>Cookie Fabrique kerkon talente</h2>
+        <p>
+          Pozita ne marketing digjital per profesjoniste te rinje ne Prishtine.
+        </p>
+        <div class="slide-butonat">
+          <a href="punet.html">Shiko pozitat</a>
+          <a href="login.html">Hyr ne llogari</a>
+        </div>
+      </div>
+      <button type="button" class="slider-majtas" id="mbrapa">&#10094;</button>
+      <button type="button" class="slider-djathtas" id="para">&#10095;</button>
+    </section>
+    <main>
+      <section class="hapat">
+        <article>
+          <p class="numri">1</p>
+          <h3>Regjistrohu</h3>
+          <p>Krijo llogarine tende falas.</p>
+        </article>
+        <article>
+          <p class="numri">2</p>
+          <h3>Kerko pune</h3>
+          <p>Gjej poziten qe te pershtatet.</p>
+        </article>
+        <article>
+          <p class="numri">3</p>
+          <h3>Apliko</h3>
+          <p>Dergo aplikimin te kompania.</p>
+        </article>
       </section>
-      <section>
+
+      <section class="kategori">
         <h2>Kategorite e punes</h2>
         <ul>
           <li>Teknologji e Informacionit</li>
@@ -40,7 +91,8 @@
           <li>Gastronomi dhe Turizem</li>
         </ul>
       </section>
-      <section>
+
+      <section class="kartat">
         <h2>Punet e fundit</h2>
         <article>
           <h3>Zhvillues i Webit(Front End)</h3>
@@ -52,6 +104,7 @@
           </p>
           <p><a href="punet.html">Shiko detajet</a></p>
         </article>
+
         <article>
           <h3>Menaxher/e Marketingu</h3>
           <p><strong>Kompania:</strong>Cookie Fabrique</p>
@@ -62,6 +115,7 @@
           </p>
           <p><a href="punet.html">Shiko detajet</a></p>
         </article>
+
         <article>
           <h3>Kontabilist/e</h3>
           <p><strong>Kompania:</strong>Bleta Konsulting</p>
@@ -73,6 +127,7 @@
           <p><a href="punet.html">Shiko detajet</a></p>
         </article>
       </section>
+
       <aside>
         <h2>Keshilla te shpejta</h2>
         <ul>
