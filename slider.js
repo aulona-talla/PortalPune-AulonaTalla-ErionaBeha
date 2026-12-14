@@ -5,39 +5,39 @@ const butoniMbrapa = document.getElementById("mbrapa");
 let slideAktual = 0;
 
 function shfaqSlide(index) {
-    slidet.forEach(function(slide) {
-        slide.classList.remove("aktiv");
-    });
+  slidet.forEach(function (slide) {
+    slide.classList.remove("aktiv");
+  });
 
-    slidet[index].classList.add("aktiv");
+  slidet[index].classList.add("aktiv");
 }
 
-butoniPara.addEventListener("click", function() {
-    slideAktual++;
+butoniPara.addEventListener("click", function () {
+  slideAktual++;
 
-    if (slideAktual >= slidet.length) {
-        slideAktual = 0;
-    }
+  if (slideAktual >= slidet.length) {
+    slideAktual = 0;
+  }
 
-    shfaqSlide(slideAktual);
+  shfaqSlide(slideAktual);
 });
 
-butoniMbrapa.addEventListener("click", function() {
-    slideAktual--;
+butoniMbrapa.addEventListener("click", function () {
+  slideAktual--;
 
-    if (slideAktual < 0) {
-        slideAktual = slidet.length - 1;
-    }
+  if (slideAktual < 0) {
+    slideAktual = slidet.length - 1;
+  }
 
-    shfaqSlide(slideAktual);
+  shfaqSlide(slideAktual);
 });
 
-setInterval(function() {
-    slideAktual++;
+setInterval(function () {
+  slideAktual++;
 
-    if (slideAktual >= slidet.length) {
-        slideAktual = 0;
-    }
+  if (slideAktual >= slidet.length) {
+    slideAktual = 0;
+  }
 
-    shfaqSlide(slideAktual);
+  shfaqSlide(slideAktual);
 }, 4000);
